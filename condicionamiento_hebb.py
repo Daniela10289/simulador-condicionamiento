@@ -1,5 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
+import streamlit as st
 
 # --------- 1. Parámetros del modelo ---------
 eta = 0.15        # tasa de aprendizaje: qué tan rápido se fortalece la asociación
